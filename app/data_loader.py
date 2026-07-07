@@ -8,7 +8,8 @@ not once per page.
 import streamlit as st
 import analytics as ax
 
-DATA_PATH = "skycity_restaurants.csv"
+import os
+DATA_PATH = os.path.join(os.path.dirname(__file__), "skycity_restaurants.csv")
 
 
 @st.cache_data
